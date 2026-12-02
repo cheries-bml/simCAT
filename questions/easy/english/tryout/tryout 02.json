@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "title": "Kisi-Kisi Tryout December 2026",
+    "show_answer": true,
+    "show_explanation": true,
+    "no_timer": true,
+    "timeLimits": {
+      "fast": 45,
+      "normal": 60,
+      "easy": 75
+    }
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "mcq",
+      "question": "The police officers and their commanders pride ___ on their successful community engagement programs.",
+      "options": {
+        "A": "them",
+        "B": "their",
+        "C": "theirs",
+        "D": "themselves",
+        "E": "they"
+      },
+      "correctAnswer": "D",
+      "explanationDetails": {
+        "details_explanation": {
+          "explanation": "The reflexive pronoun 'themselves' is required because the subject ('officers and commanders') and the object of the verb 'pride' are the same."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "type": "mcq",
+      "question": "Which sentence demonstrates the correct word order for an adverbial phrase of time and place in a military context?",
+      "options": {
+        "A": "The military battalion deployed rapidly to the disaster-stricken area yesterday morning.",
+        "B": "The military battalion deployed yesterday morning rapidly to the disaster-stricken area.",
+        "C": "The military battalion deployed to the disaster-stricken area yesterday morning rapidly.",
+        "D": "The military battalion rapidly to the disaster-stricken area deployed yesterday morning.",
+        "E": "The military battalion yesterday morning to the disaster-stricken area deployed rapidly."
+      },
+      "correctAnswer": "A",
+      "explanationDetails": {
+        "details_explanation": {
+          "explanation": "The standard English word order for adverbials is Manner ('rapidly'), then Place ('to the disaster-stricken area'), then Time ('yesterday morning')."
+        }
+      }
+    },
+    {
+      "id": 3,
+      "type": "mcq",
+      "passage": "The Indonesian Military is upgrading its maritime domain awareness systems to counter non-traditional threats. Enhanced radar and satellite tracking enable the early detection of illegal fishing vessels and unauthorized maritime activities, protecting national resources.",
+      "question": "How do upgraded maritime domain awareness systems specifically counter non-traditional threats?",
+      "options": {
+        "A": "By engaging in direct naval combat with foreign fleets",
+        "B": "By enabling early detection of illegal fishing and unauthorized activities",
+        "C": "By replacing the need for physical naval patrols",
+        "D": "By focusing exclusively on deep-ocean scientific research",
+        "E": "By imposing heavy taxes on legitimate commercial shipping"
+      },
+      "correctAnswer": "B",
+      "explanationDetails": {
+        "details_explanation": {
+          "explanation": "The passage states these systems 'enable the early detection of illegal fishing vessels and unauthorized maritime activities'."
+        }
+      }
+    },
+    {
+      "id": 4,
+      "type": "mcq",
+      "question": "What legal obligation requires a civil servant or public official to act solely in the best interest of the public or the organization, rather than for personal gain?",
+      "options": {
+        "A": "Fiduciary duty",
+        "B": "Freedom of speech",
+        "C": "Right to assembly",
+        "D": "Executive immunity",
+        "E": "Statute of limitations"
+      },
+      "correctAnswer": "A",
+      "explanationDetails": {
+        "details_explanation": {
+          "explanation": "A fiduciary duty is a legal obligation of one party to act in the best interest of another, requiring utmost good faith, loyalty, and avoidance of conflicts of interest."
+        }
+      }
+    }
+  ]
+}
